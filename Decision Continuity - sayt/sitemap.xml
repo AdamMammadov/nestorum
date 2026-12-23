@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://nestorum.vercel.app/</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/"/></url>
+  <url><loc>https://nestorum.vercel.app/en/</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/"/></url>
+  <url><loc>https://nestorum.vercel.app/ovlad.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/ovlad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/family.html"/></url>
+  <url><loc>https://nestorum.vercel.app/en/family.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/ovlad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/family.html"/></url>
+  <url><loc>https://nestorum.vercel.app/musavir.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/musavir.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/advisers.html"/></url>
+  <url><loc>https://nestorum.vercel.app/en/advisers.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/musavir.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/advisers.html"/></url>
+  <url><loc>https://nestorum.vercel.app/kitab.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/kitab.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/book.html"/></url>
+  <url><loc>https://nestorum.vercel.app/en/book.html</loc><xhtml:link rel="alternate" hreflang="az" href="https://nestorum.vercel.app/kitab.html"/><xhtml:link rel="alternate" hreflang="en" href="https://nestorum.vercel.app/en/book.html"/></url>
+</urlset>

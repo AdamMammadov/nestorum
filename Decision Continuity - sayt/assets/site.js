@@ -51,7 +51,7 @@
     const who = [name.value.trim(), company.value.trim()].filter(Boolean).join(', ');
     const message = [form.dataset.hello, text.value.trim(), who].filter(Boolean).join('\n\n');
     whatsapp.href = 'https://wa.me/994706331441?text=' + encodeURIComponent(message);
-    mail.href = `mailto:mammadovadem842@gmail.com?subject=Decision%20Continuity&body=${encodeURIComponent(message)}`;
+    mail.href = `mailto:mammadovadem842@gmail.com?subject=Nestorum&body=${encodeURIComponent(message)}`;
   };
   form.addEventListener('input', write);
   form.addEventListener('submit', (e) => e.preventDefault());

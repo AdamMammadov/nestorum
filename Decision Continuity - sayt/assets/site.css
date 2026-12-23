@@ -112,6 +112,7 @@ progress.grey::-moz-progress-bar { background: #7b8394; }
 .years li.on { height: 40px; width: 3px; margin-left: -1px; background: var(--gold); }
 .years li.on span { color: var(--gold); font: 600 1.75rem/1 var(--serif); }
 .years p { margin-top: 14px; }
+.years p a { display: inline-block; padding: 4px 0; color: var(--on-night); }
 .y1996 { left: 0; } .y1998 { left: 7.14%; } .y2001 { left: 17.86%; } .y2004 { left: 28.57%; } .y2006 { left: 35.71%; }
 .y2008 { left: 42.86%; } .y2009 { left: 46.43%; } .y2012 { left: 57.14%; } .y2014 { left: 64.29%; } .y2015 { left: 67.86%; }
 .y2017 { left: 75%; } .y2019 { left: 82.14%; } .y2021 { left: 89.29%; } .y2023 { left: 96.43%; } .y2024 { left: 100%; }
@@ -130,6 +131,15 @@ progress.grey::-moz-progress-bar { background: #7b8394; }
 .quotes { font: 500 clamp(1.25rem, 2vw, 1.55rem)/1.35 var(--serif); }
 .after { margin-top: clamp(32px, 4vw, 52px); font-size: 1.25rem; max-width: 40em; }
 .night p.after { color: var(--gold); }
+
+.doors { margin-top: clamp(44px, 5vw, 72px); padding-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--line); }
+.doors h3 { margin-bottom: 10px; }
+.doors p + p { margin-top: 10px; font-weight: 600; }
+.wide-rows { margin-top: clamp(32px, 4vw, 52px); max-width: 52em; }
+.gap { margin-top: 34px; }
+.paper { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--night-line); }
+.paper a { display: inline-block; padding: 6px 0; color: var(--on-night); font-weight: 600; }
+.paper .note { display: block; }
 
 /* four steps */
 .step { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 6vw, 92px); align-items: center; margin-top: clamp(56px, 7vw, 104px); }

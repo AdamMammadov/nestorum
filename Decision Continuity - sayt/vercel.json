@@ -13,6 +13,10 @@
       ]
     },
     {
+      "source": "/assets/(.*).pdf",
+      "headers": [{ "key": "Content-Security-Policy", "value": "frame-ancestors 'none'" }]
+    },
+    {
       "source": "/assets/fonts/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     }

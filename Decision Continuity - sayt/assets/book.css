@@ -1,0 +1,36 @@
+/* The sample archive as a book. The text part is the page that the program itself downloads
+   (frontend/src/lib/book.ts); its style is here, in a file, because the site allows no inline styles. */
+body { margin: 0; background: #f4f3ef; color: #1a2232; font: 1.125rem/1.65 Georgia, "Times New Roman", serif; -webkit-text-size-adjust: 100%; overflow-wrap: break-word; }
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+main { max-width: 42rem; margin: 0 auto; padding: 5rem 1.5rem 6rem; }
+h1 { font-size: 2.6rem; line-height: 1.15; margin: 0; }
+h2 { font-size: 1.9rem; margin: 5rem 0 0; padding-top: 1.5rem; border-top: 1px solid #c9c4b6; }
+h3 { font-size: 1.35rem; line-height: 1.3; margin: .2rem 0 .6rem; }
+h4 { font-size: .95rem; font-weight: 400; color: #5d6472; margin: 1.2rem 0 0; }
+p { margin: .4rem 0 0; }
+article { margin-top: 3rem; }
+.year, .small { font-size: .95rem; color: #5d6472; }
+.small { margin-top: 1rem; }
+a { color: #6f521b; }
+main ul { list-style: none; margin: 2.5rem 0 0; padding: 0; }
+main li { margin: .3rem 0; }
+main li a { display: inline-block; padding: .3rem 0; }
+main footer { margin-top: 5rem; padding-top: 1.5rem; border-top: 1px solid #c9c4b6; font-size: .95rem; color: #5d6472; }
+
+/* what the site adds around the book */
+.band, aside { background: #141d2e; color: #c4c9d3; padding: 1.1rem max(5vw, 1.25rem) 1.5rem; }
+.band > *, aside > * { max-width: 42rem; margin-inline: auto; }
+.band nav { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; }
+.band a { color: #f2ede4; text-decoration: none; padding: .5rem 0; }
+.band .logo { display: flex; align-items: center; gap: .7rem; font-size: 1.2rem; font-weight: 700; }
+.band p { margin-top: .7rem; font-size: 1.0625rem; }
+.band b { color: #f2ede4; }
+aside { padding-block: 4rem; }
+aside p { font-size: 1.5rem; line-height: 1.35; color: #f2ede4; }
+aside p + p { margin-top: 1.6rem; }
+.btn { display: inline-block; background: #d6b06a; color: #171d29; font-size: 1.125rem; font-weight: 700; text-decoration: none; padding: .8rem 1.6rem; border-radius: 8px; }
+.btn:hover { background: #e4c589; }
+:focus-visible { outline: 3px solid #d6b06a; outline-offset: 3px; border-radius: 4px; }
+@media (max-width: 480px) { h1 { font-size: 2.1rem; } h2 { font-size: 1.6rem; margin-top: 4rem; } main { padding: 3.5rem 1.25rem 4rem; } }
+@media print { .band, aside { display: none; } body { background: #fff; font-size: 11pt; } main { max-width: none; padding: 0; } h2 { break-before: page; border: 0; margin: 0; } h3 { break-after: avoid; } article { margin-top: 2rem; } }
