@@ -1,5 +1,5 @@
 'use strict';
-// No cookies, no statistics, nothing is sent anywhere: this file only moves things on the page.
+// No cookies, nothing is sent anywhere: this file only moves things on the page.
 {
   const all = (css, root = document) => [...root.querySelectorAll(css)];
 
