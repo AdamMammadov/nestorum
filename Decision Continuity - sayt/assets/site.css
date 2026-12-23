@@ -123,6 +123,11 @@ progress.grey::-moz-progress-bar { background: #7b8394; }
 .night .rows > * { border-color: var(--night-line); }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 88px); margin-top: clamp(36px, 4.5vw, 60px); }
 .two h3 { margin-bottom: 18px; }
+/* who built it */
+.says p + p { margin-top: 18px; }
+.says .lead { margin-top: 0; color: var(--ink); font: 500 clamp(1.25rem, 2vw, 1.55rem)/1.35 var(--serif); }
+.says a, .reach + .note a { display: inline-block; padding: 4px 0; }
+.says + div .rows b { display: block; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px clamp(28px, 4vw, 56px); margin-top: clamp(36px, 4.5vw, 60px); }
 .four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px clamp(24px, 3vw, 40px); margin-top: clamp(36px, 4.5vw, 60px); }
 .three > *, .four > * { border-top: 1px solid var(--line); padding-top: 20px; }
